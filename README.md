@@ -20,4 +20,4 @@ Disclaimer
 These notes are for **educational purposes only**.
 
 Author
-Mashud Etudaye
+Mashud Etudaye Siyaka
